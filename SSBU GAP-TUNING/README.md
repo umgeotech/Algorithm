@@ -1,0 +1,9 @@
+SSBU GAP-TUNING
+
+This algorithm contains Python code samples and data example for the paper “Bridging Soil Type and Formation for Probabilistic Large Geological Models”. The program can refine local geological details of both two-level of informaiton, including formaiton and soil types. 
+The code is written for Python 3.8.8.
+
+Please get in touch with us via umgeomech@gmail.com for any inquiries related to this algorithm. Thank you!
+
+Citation
+TBC.
