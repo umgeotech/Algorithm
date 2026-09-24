@@ -5,8 +5,6 @@ The code is written for Python 3.8.8.
 
 Codes for repsective file will be avaiable upon paper acceptance.
 
-Please get in touch with us via umgeomech@gmail.com for any inquiries related to this algorithm. Thank you!
-
 Citation
 
 TBC.
