@@ -7,4 +7,4 @@ Codes for repsective file will be avaiable upon paper acceptance.
 
 Citation
 
-TBC.
+Yan, W., Ieong, K.P., Yu, P., Shen, P., & Zhou, W.H. (in press). Bridging soil type and formation for probabilistic large geological models. Underground Space.
